@@ -1,0 +1,16 @@
+meme_dict = {
+            "CRINGE": "Qualcosa di eccezionalmente strano o imbarazzante",
+            "LOL": "Una risposta comune a qualcosa di divertente",
+            "SHEESH": "leggera disapprovazione",
+            "CREEPY": "spaventoso, inquietante",
+            "PARA": "preoccuparsi per qualcosa",
+            "AURA": "qualcosa di assurdo",
+            "PRIME": "Qualcuno che fa tanta aura",
+            "GLASSO": "Cool\comandare\riposarsi",
+            "LETSGOSKI": "Evvai"
+                        }
+parola = input("Scrivi una parola che non capisci (usa solo lettere maiuscole!): ")
+if parola in meme_dict.keys():
+    print("Significato:", meme_dict[parola])
+else:
+    print("Non l'ho trovata. Controlla le lettere maiuscole\se esiste in questo dizionario\se è stata inventata)
